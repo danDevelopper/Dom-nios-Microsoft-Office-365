@@ -1,0 +1,15 @@
+outlook.office365.com
+outlook.office.com
+smtp.office365.com
+login.microsoftonline.com
+login.live.com
+graph.microsoft.com
+office365.com
+portal.office.com
+onedrive.live.com
+onedrive.office365.com
+teams.microsoft.com
+sharepoint.com
+*.sharepoint.com
+*.office365.com
+*.microsoftonline.com
